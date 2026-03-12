@@ -1,0 +1,4 @@
+interface:
+  display_name: "Poco Shopify CSV Builder"
+  short_description: "Build Poco Shopify CSV from cargo, ERP, and export"
+  default_prompt: "Use $poco-shopify-products-csv-builder to generate a Shopify Products CSV from a Poco EN cargo workbook, ERP inventory workbook, and existing Shopify export, using ERP image links and handling 2024 or newer cargo layouts."
